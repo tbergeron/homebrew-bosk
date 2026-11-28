@@ -1,6 +1,6 @@
 cask "bosk" do
-  version "0.18.3"
-  sha256 "af26a5af41d89fc1011b4b9964ffa25876c7ae2fa238dcff7e929bd11c2b4fd0"
+  version "0.19.0"
+  sha256 "c4e562fde48bf8bf576835681642c37a15523cd6349fdb3b35f0ce469382c0aa"
 
   url "https://github.com/tbergeron/bosk-browser/releases/download/v#{version}/Bosk-#{version}.dmg"
   name "Bosk"
